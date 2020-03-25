@@ -8,3 +8,4 @@ The code provided here was modified from the Barocas Lab multiscale finite eleme
 *  Chandran, P.L., Stylianopoulos, T., & Barocas, V.H. (2008). Microstructure-Based, Multiscale Modeling for the Mechanical Behavior of Hydrated Fiber Networks. Multiscale Modeling & Simulation, 7, 22-43. [https://doi.org/10.1137/070689504](https://doi.org/10.1137/070689504)
 
 # Flow Chart
+![](https://user-images.githubusercontent.com/26487423/77588614-388ca280-6eb8-11ea-849c-b7e06338a174.PNG)
