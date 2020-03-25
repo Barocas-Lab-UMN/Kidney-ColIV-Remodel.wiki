@@ -1,0 +1,1 @@
+For more information on our lab, please visit our [webpage](https://sites.google.com/a/umn.edu/barocas/home), follow us on [twitter](https://twitter.com/BarocasLab), or like us on [Facebook](https://www.facebook.com/barocaslabgroup/). 
