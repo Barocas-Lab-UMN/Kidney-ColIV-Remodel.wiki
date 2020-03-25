@@ -1,4 +1,4 @@
-# Table of contents
+# Contents
 - [About](#About)
 - [Authors](#Authors)
 - [Abstract](#Abstract)  
