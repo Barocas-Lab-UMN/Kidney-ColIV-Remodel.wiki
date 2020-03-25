@@ -1,6 +1,6 @@
  # Contents
-1. [Overview](#overview)[Overview] (#overview)
-2. [Flow Chart] (#flow-Chart)
+1. [Overview]
+2. [Flow Chart](#flow-Chart)
 
 # Overview
 The code provided here was modified from the Barocas Lab multiscale finite element code, which has been used to model various fibrous tissues. Briefly, representative volume elements (RVEs) at the Gauss integration points of the finite element model are used to model fiber network mechanics in place of a constitutive model. For more more thorough background on this multiscale finite element modeling framework, please consult the following papers:
