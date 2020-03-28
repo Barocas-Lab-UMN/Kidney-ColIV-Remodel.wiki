@@ -15,4 +15,5 @@ The modeling framework used is shown below (graphic adapted from Amy Claeson):
 Model geometry was 
 ![](https://user-images.githubusercontent.com/26487423/77831333-81349d80-70fc-11ea-99fb-78f1700773e9.PNG)
 
+![](https://user-images.githubusercontent.com/26487423/77831334-842f8e00-70fc-11ea-9672-2a38c204ce8e.PNG)
 # RVE Network Generation
