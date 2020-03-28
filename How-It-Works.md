@@ -11,7 +11,8 @@ The code provided here was modified from the Barocas Lab multiscale finite eleme
 The modeling framework used is shown below (graphic adapted from Amy Claeson): 
 ![](https://user-images.githubusercontent.com/26487423/77588614-388ca280-6eb8-11ea-849c-b7e06338a174.PNG)
 
-# Finite Element Mesh Generation
+# Finite Element Geometry & Mesh Generation
 Model geometry was 
+![](https://user-images.githubusercontent.com/26487423/77831333-81349d80-70fc-11ea-99fb-78f1700773e9.PNG)
 
 # RVE Network Generation
