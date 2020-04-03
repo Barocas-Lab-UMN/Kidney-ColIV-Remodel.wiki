@@ -6,6 +6,7 @@
 - [License](#License)
 - [Acknowledgements](#Acknowledgements)
 
+# About
 This repository contains the code used for generating data in the paper "Glomerular Filtration and Podocyte Tensional Homeostasis: Importance of the Minor Type IV Collagen Network" by Bersie-Larson et al. 
 
 Tags:
